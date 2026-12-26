@@ -1,0 +1,85 @@
+{
+  "employee_id": "E1",
+  "month": "2026-11",
+  "opening": 3250.0,
+  "closing": 4630.2,
+  "rows": [
+    {
+      "date": "2026-11-01",
+      "description": "راتب شهر نوفمبر",
+      "debit": 0,
+      "credit": 9000.0,
+      "balance": 12250.0
+    },
+    {
+      "date": "2026-11-02",
+      "description": "إيجار الشقة",
+      "debit": 3000.0,
+      "credit": 0,
+      "balance": 9250.0
+    },
+    {
+      "date": "2026-11-03",
+      "description": "سوبرماركت الحي",
+      "debit": 640.5,
+      "credit": 0,
+      "balance": 8609.5
+    },
+    {
+      "date": "2026-11-05",
+      "description": "محطة وقود",
+      "debit": 180.0,
+      "credit": 0,
+      "balance": 8429.5
+    },
+    {
+      "date": "2026-11-08",
+      "description": "فاتورة جوال",
+      "debit": 230.0,
+      "credit": 0,
+      "balance": 8199.5
+    },
+    {
+      "date": "2026-11-12",
+      "description": "مطعم",
+      "debit": 145.75,
+      "credit": 0,
+      "balance": 8053.75
+    },
+    {
+      "date": "2026-11-15",
+      "description": "قسط سيارة",
+      "debit": 1450.0,
+      "credit": 0,
+      "balance": 6603.75
+    },
+    {
+      "date": "2026-11-18",
+      "description": "صيدلية",
+      "debit": 96.25,
+      "credit": 0,
+      "balance": 6507.5
+    },
+    {
+      "date": "2026-11-20",
+      "description": "سوبرماركت الحي",
+      "debit": 512.3,
+      "credit": 0,
+      "balance": 5995.2
+    },
+    {
+      "date": "2026-11-25",
+      "description": "رسوم مدرسة",
+      "debit": 1200.0,
+      "credit": 0,
+      "balance": 4795.2
+    },
+    {
+      "date": "2026-11-28",
+      "description": "محطة وقود",
+      "debit": 165.0,
+      "credit": 0,
+      "balance": 4630.2
+    }
+  ]
+}

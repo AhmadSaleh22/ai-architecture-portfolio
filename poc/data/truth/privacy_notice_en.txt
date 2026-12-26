@@ -1,0 +1,9 @@
+Hesal privacy notice (summary)
+1. Bank statements
+Uploading a bank statement is optional. Statements are stored encrypted for one year and then deleted. Hesal keeps only the totals per category.
+2. Who sees your data
+Your employer and partner companies see totals only. They never see your spending, your statements or your chats with the assistant.
+3. Where your data is kept
+All your data, including chats with the assistant, is stored and processed in Saudi Arabia.
+4. Your rights
+You can ask to see, correct or delete your data at any time from the privacy page in the app.

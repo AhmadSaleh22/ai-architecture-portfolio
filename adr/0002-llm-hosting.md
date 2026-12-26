@@ -26,6 +26,15 @@ C breaks the data rule. Between A and B, A keeps the data in the country, costs 
 - We depend on one provider's prices and on it keeping servers in the country.
 - Every call goes through our own code first, so the rules in P1 and P3 apply whatever model we use.
 
+## If the LLM API is down
+
+Customers barely notice; the admin side does.
+
+- The site, cart, checkout and recommendations keep working. Recommendations come from vectors built the night before (ADR 0004), not from live LLM calls.
+- Offers already approved keep running.
+- Abandoned-cart reminders go out with a fixed template ("You left something in your cart") instead of AI-written text, so they still arrive within the hour (ADR 0003). The message limit (P3) still applies.
+- The admin advisor (P2) and new offer suggestions pause until the API is back. The admin sees that the AI is unavailable.
+
 ## Revisit if
 
 - ShopCo grows a lot, or becomes a platform for many stores, and the monthly API bill gets close to what our own servers would cost.

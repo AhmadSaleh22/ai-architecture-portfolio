@@ -31,9 +31,17 @@ KSA first. Each country gets its own copy, and an employee's data stays in their
 
 ## What AI adds
 
-- **Monthly money plan.** The employee can upload last month's bank statement. The assistant suggests a plan and shows what saving X% for N months adds up to. The numbers are calculated in code; the LLM explains them.
-- **Money questions.** Monthly, quarterly and yearly plans, spending worth cutting, services they need, and ways to invest in themselves and their family (courses, education, health). Answers come from the employee's own numbers and from Hesal's documents: qard hasan and lease-to-own terms, their company's policy, and the details of each service.
-- **Services that fit.** Services are suggested by what matters to the employee (interests, family situation, with their consent), and only those they are allowed to use and can afford.
+Course domain: Arabic Scanned-Document & Brochure Q&A, applied to Hesal. Details in [architecture-document.md](architecture-document.md).
+
+v1:
+
+- **Questions about Hesal's documents.** Qard hasan and lease-to-own terms, the company's policy and partner brochures, in Arabic or English. Scanned contracts and image-heavy brochures are read in tiers: text layer, OCR, then a vision model for brochures only (ADR 0003). Answers cite the page.
+- **Statement reader.** The employee can upload last month's bank statement. Hesal turns it into category totals that must reconcile with the balance.
+- **Monthly money plan.** The assistant shows what saving X% for N months adds up to. The numbers are calculated in code; the LLM explains them.
+- **Services that fit.** Services are suggested by what matters to the employee (interests, family situation, with their consent), and only those they are allowed to use and can afford. In v1 this is a rules filter (allowed by the employer and affordable); an ML recommender waits for enough data (Day-1 check, B.4).
+
+Round 2 (ADR 0005):
+
 - **Applying for a service (agent).** The agent checks eligibility, prepares the application and shows it to the employee. Once the employee confirms, it goes to their company for approval, then to the Hesal team, who submit it to the partner.
 
 ## Users
@@ -80,6 +88,7 @@ Assumed until there's a source.
 
 ## Out of scope (v1)
 
+- The application agent (Round 2, ADR 0005)
 - A self-service portal for partners (the Hesal team adds services by hand)
 - A Hesal payment card
 - Direct bank connections (open banking)
@@ -94,9 +103,11 @@ Assumed until there's a source.
 
 ```
 README.md   scenario, goals, rules, assumptions
+architecture-document.md   the capstone document, sections A-E
+../poc/     the runnable PoC and its evals
 docs/       one file per session: 01-framing.md, ...
 diagrams/   C4 diagrams; sources in diagrams/src/
 adr/        Hesal decisions, one per file
 ```
 
-Final files go here too: `architecture.pdf` and `slides.pdf`. Due 13 Dec 2026 (part 1: 14 Nov). Pass mark 70/100.
+Final files go here too: `architecture-document.pdf` (from [architecture-document.md](architecture-document.md)) and `walkthrough-slides.pdf`. Due 25 Dec 2026, 23:59 EET. Pass mark 70/100.

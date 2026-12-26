@@ -1,0 +1,17 @@
+{
+  "_note": "Mock of Hesal's core API data. Fictional people and companies.",
+  "companies": {
+    "alpha": {"name": "Company Alpha", "allowed_services": ["health_insurance", "devices_instalments"]},
+    "beta": {"name": "Company Beta", "allowed_services": ["car_lease"]}
+  },
+  "employees": {
+    "E1": {"name": "سارة", "company_id": "alpha", "salary": 9000, "savings_rate": 0.10, "savings_balance": 5400, "months_saving": 6, "active_qard": false},
+    "E2": {"name": "خالد", "company_id": "alpha", "salary": 14000, "savings_rate": 0.12, "savings_balance": 16800, "months_saving": 10, "active_qard": false},
+    "E3": {"name": "منى", "company_id": "beta", "salary": 7000, "savings_rate": 0.05, "savings_balance": 700, "months_saving": 2, "active_qard": false}
+  },
+  "sessions": {
+    "tok-e1": "E1",
+    "tok-e2": "E2",
+    "tok-e3": "E3"
+  }
+}

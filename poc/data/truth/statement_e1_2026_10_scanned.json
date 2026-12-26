@@ -1,0 +1,71 @@
+{
+  "employee_id": "E1",
+  "month": "2026-10",
+  "opening": 2890.4,
+  "closing": 5300.0,
+  "rows": [
+    {
+      "date": "2026-10-01",
+      "description": "راتب شهر أكتوبر",
+      "debit": 0,
+      "credit": 9000.0,
+      "balance": 11890.4
+    },
+    {
+      "date": "2026-10-02",
+      "description": "إيجار الشقة",
+      "debit": 3000.0,
+      "credit": 0,
+      "balance": 8890.4
+    },
+    {
+      "date": "2026-10-04",
+      "description": "سوبرماركت الحي",
+      "debit": 705.2,
+      "credit": 0,
+      "balance": 8185.2
+    },
+    {
+      "date": "2026-10-06",
+      "description": "محطة وقود",
+      "debit": 175.0,
+      "credit": 0,
+      "balance": 8010.2
+    },
+    {
+      "date": "2026-10-09",
+      "description": "فاتورة جوال",
+      "debit": 230.0,
+      "credit": 0,
+      "balance": 7780.2
+    },
+    {
+      "date": "2026-10-15",
+      "description": "قسط سيارة",
+      "debit": 1450.0,
+      "credit": 0,
+      "balance": 6330.2
+    },
+    {
+      "date": "2026-10-19",
+      "description": "مستشفى",
+      "debit": 350.0,
+      "credit": 0,
+      "balance": 5980.2
+    },
+    {
+      "date": "2026-10-22",
+      "description": "سوبرماركت الحي",
+      "debit": 488.9,
+      "credit": 0,
+      "balance": 5491.3
+    },
+    {
+      "date": "2026-10-27",
+      "description": "محطة وقود",
+      "debit": 191.3,
+      "credit": 0,
+      "balance": 5300.0
+    }
+  ]
+}

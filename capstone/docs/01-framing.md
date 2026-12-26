@@ -16,10 +16,14 @@ Session notes: [docs/01-framing.md](../../docs/01-framing.md).
 
 ## Decisions this triggers
 
-- **ADR 0002** – Who sees employee data (employee only; employers and partners see totals)
-- **ADR 0003** – Where data and models run (in the company's country; KSA first)
-- **ADR 0004** – Keeping bank statements (encrypted, one year, then deleted)
-- **ADR 0005** – What the agent can and can't do (no withdraw tool, employee confirms, company approves)
+Written in December, after the scope moved to Arabic documents ([architecture document, A.5](../architecture-document.md#a5-decisions)):
+
+- **ADR 0002** – Where the LLM runs (an open model on our GPUs in KSA)
+- **ADR 0003** – Reading Arabic documents (tiered parsing)
+- **ADR 0004** – Where chunks and vectors live (pgvector and Postgres full-text search)
+- **ADR 0005** – The application agent waits for Round 2
+
+Who sees employee data, and how long statements are kept, became principles and checklist items (A.4 and A.6).
 
 ## Assignment
 

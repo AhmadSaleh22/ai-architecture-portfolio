@@ -27,6 +27,12 @@ C breaks the data rule. Between A and B, 80 products don't justify a second data
 - Vector search shares the database with orders; at this size that's fine.
 - Product vectors are rebuilt in the nightly job when products or descriptions change (ADR 0003). The vectors are made with the in-country API (ADR 0002).
 
+## If vector search is slow or down
+
+- Customers see best sellers instead, labelled "Best sellers", not "Picked for you", until search is back.
+- This is a short exception to P4 (interests first): showing popular products is better than an empty section, and the label is honest about what it is.
+- Orders come first: if vector search starts slowing checkout, it's switched off and best sellers are shown.
+
 ## Revisit if
 
 - The catalogue grows to many thousands of products, or ShopCo becomes a platform for many stores, and searches get slow.

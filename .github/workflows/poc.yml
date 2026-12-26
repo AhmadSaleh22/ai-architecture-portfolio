@@ -1,0 +1,19 @@
+name: poc
+on:
+  push:
+    paths: ["poc/**", ".github/workflows/poc.yml"]
+  pull_request:
+    paths: ["poc/**"]
+jobs:
+  release-gates:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: poc
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-ara
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - run: uv run python -m pytest -q
+      - run: uv run python evals/run_evals.py

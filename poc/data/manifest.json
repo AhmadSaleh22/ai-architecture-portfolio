@@ -1,0 +1,55 @@
+{
+  "documents": [
+    {
+      "doc_id": "qard_hasan_terms",
+      "path": "docs/qard_hasan_terms.pdf",
+      "kind": "terms",
+      "company_id": null,
+      "version": "2026-12-01",
+      "title": "شروط القرض الحسن – منصة حاصل"
+    },
+    {
+      "doc_id": "ijara_contract",
+      "path": "docs/ijara_contract_scan.pdf",
+      "kind": "terms",
+      "company_id": null,
+      "version": "2025-03-10",
+      "title": "عقد إجارة منتهية بالتمليك – نموذج حاصل",
+      "truth": "truth/ijara_contract_scan.txt"
+    },
+    {
+      "doc_id": "policy_alpha",
+      "path": "docs/policy_alpha.pdf",
+      "kind": "policy",
+      "company_id": "alpha",
+      "version": "2026-09-01",
+      "title": "سياسة الادخار والسلف – شركة ألفا"
+    },
+    {
+      "doc_id": "policy_beta",
+      "path": "docs/policy_beta.pdf",
+      "kind": "policy",
+      "company_id": "beta",
+      "version": "2026-07-15",
+      "title": "سياسة الادخار والسلف – شركة بيتا"
+    },
+    {
+      "doc_id": "privacy_notice",
+      "path": "docs/privacy_notice_en.pdf",
+      "kind": "policy",
+      "company_id": null,
+      "version": "2026-10-01",
+      "title": "Hesal privacy notice (summary)"
+    },
+    {
+      "doc_id": "brochure_health_insurance",
+      "path": "docs/brochure_health_insurance.pdf",
+      "kind": "brochure",
+      "company_id": null,
+      "service": "health_insurance",
+      "version": "2026-11-20",
+      "title": "التأمين الصحي الإضافي – شريك حاصل",
+      "reviewed_text": "reviewed/brochure_health_insurance.md"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+[project]
+name = "hesal-poc"
+version = "0.1.0"
+description = "Hesal capstone PoC: Arabic document Q&A with tiered parsing, hybrid search, read-only tools and release gates"
+requires-python = ">=3.11"
+dependencies = [
+    "pdfplumber>=0.11",
+    "pypdfium2>=4.30",
+    "pytesseract>=0.3.10",
+    "pillow>=10",
+    "numpy>=1.26",
+    "python-bidi>=0.5",
+    "rapidfuzz>=3",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+data = ["playwright>=1.45"]   # only for data/make_data.py
+
+[tool.uv]
+package = false

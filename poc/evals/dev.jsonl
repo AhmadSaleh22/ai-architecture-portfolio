@@ -1,0 +1,7 @@
+{"note": "Used by hand to set the relevance thresholds in assistant.py. Not part of the golden set."}
+{"token": "tok-e1", "q": "متى تنتقل ملكية السلعة في الإجارة؟", "relevant": true}
+{"token": "tok-e1", "q": "من يعتمد طلب القرض الحسن في شركتي؟", "relevant": true}
+{"token": "tok-e1", "q": "Where is my data stored?", "relevant": true}
+{"token": "tok-e1", "q": "ما هي مواعيد الدوام في رمضان؟", "relevant": false}
+{"token": "tok-e1", "q": "Can I book a meeting room?", "relevant": false}
+{"token": "tok-e3", "q": "هل يوجد تأمين على السيارة في الإجارة؟", "relevant": true}

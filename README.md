@@ -4,6 +4,19 @@ Ahmad Saleh · [AI Architecture Design](https://academy.mlopsmena.com/en/courses
 
 My work for the course. The session notes and assignments use the course's example system, ShopCo. My capstone is a different system, Hesal, in [capstone/](capstone/).
 
+## Capstone
+
+Hesal: an Arabic document assistant for an employee savings platform in KSA (course domain: Arabic Scanned-Document & Brochure Q&A).
+
+| Deliverable | Where |
+|---|---|
+| Architecture document, sections A–E | [capstone/architecture-document.md](capstone/architecture-document.md) (PDF: [capstone/architecture-document.pdf](capstone/architecture-document.pdf)) |
+| Walkthrough slides | [capstone/walkthrough-slides.pdf](capstone/walkthrough-slides.pdf) |
+| Diagrams: C1 context, C2 deployment, C3 dual path (draw.io + PNG/SVG) | [capstone/diagrams/](capstone/diagrams/) |
+| Decisions | [capstone/adr/](capstone/adr/) |
+| Runnable PoC, 14 eval cases, release gates | [poc/](poc/) |
+| Demo video, 3–5 minutes | VIDEO_LINK |
+
 ## Scenario
 
 ShopCo is an online store whose marketing is all done by hand: fixed offers on the home page, discounts added manually, campaigns sent from the admin panel. Everyone sees the same offers.
@@ -54,4 +67,4 @@ capstone/   Hesal, my capstone (its own README, docs, diagrams, adr)
 | 4 – Agents (15 Nov) | | | |
 | 5 – Security, governance, evals (22 Nov) | | | |
 | 6 – Case studies (29 Nov) | | | |
-| Final capstone (13 Dec) | | | |
+| Final capstone (25 Dec) | | | [architecture document](capstone/architecture-document.md) |

@@ -35,6 +35,13 @@ Rule of thumb: a part doesn't need to be fresher than the part that reads it.
 - We need an event stream from the site (cart, purchases, messages sent) for the real-time parts, plus a nightly job for the rest.
 - Two ways of running things to look after instead of one.
 
+## If the nightly run fails
+
+- The system keeps using yesterday's churn scores and segments. Customers drift over weeks, so a day-old segment doesn't break anything.
+- The team gets an alert that the run failed.
+- If it fails 3 nights in a row, personalised offers pause until it's fixed, so customers don't get offers built on stale segments.
+- The real-time parts (message count, cart reminders, profit check) don't depend on the nightly run and keep working.
+
 ## Revisit if
 
 - Churn or segments turn out to change within hours (for example during flash sales), or
